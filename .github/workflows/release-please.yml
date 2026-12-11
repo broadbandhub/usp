@@ -1,0 +1,25 @@
+name: release-please
+
+# Keeps one Release PR open against main with the next version and the
+# changelog entry built from the commits since the last tag. Merging that PR
+# creates the vX.Y.Z tag, which is what apps depend on.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions: {}
+
+concurrency:
+  group: release-please
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: googleapis/release-please-action@v5

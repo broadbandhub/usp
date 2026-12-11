@@ -1,0 +1,8 @@
+[package]
+name = "usp"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "TR-369 USP over a gateway's Unix domain sockets, for apps that run on the gateway"
+repository = "https://github.com/broadbandhub/usp"
+publish = false
