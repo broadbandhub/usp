@@ -97,7 +97,7 @@ Not on crates.io. Depend on a tag:
 
 ```toml
 [dependencies]
-usp = { git = "https://github.com/broadbandhub/usp", tag = "v0.1.0" }
+usp = { git = "https://github.com/cpecontainers/usp", tag = "v0.1.0" }
 ```
 
 ## Where it has run
@@ -106,7 +106,7 @@ Against obuspa as the Broker, in the
 [cpe-labs](https://github.com/ispx-limited/cpe-labs) harnesses, emulated:
 
 - The Service, in
-  [app-sample-usp-metrics](https://github.com/broadbandhub/app-sample-usp-metrics),
+  [app-sample-usp-metrics](https://github.com/cpecontainers/app-sample-usp-metrics),
   on prplOS 5.2.1 and OpenWrt 24.10.8: registration, Get, Set and
   events to a subscription.
 - The client, on prplOS 5.2.1: Get, and Add, Set and Delete of a row
